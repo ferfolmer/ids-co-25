@@ -3,3 +3,5 @@
 void leds_init_driver(uint16_t * virual_port);
 
 void leds_turn_on(int led);
+
+void leds_turn_off(int led);

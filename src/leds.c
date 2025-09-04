@@ -10,3 +10,7 @@ void leds_init_driver(uint16_t * virual_port) {
 void leds_turn_on(int led) {
     *port = 1 << 2;
 }
+
+void leds_turn_off(int led) {
+    *port = 0x0000;
+}
