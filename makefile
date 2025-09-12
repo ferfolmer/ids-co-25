@@ -19,3 +19,7 @@ $(OBJ_DIR)/%.o: $(SRC_DIR)/%.c
 
 clean:
 	@rm -r $(OUT_DIR)
+
+doc:
+	@doxygen doxyfile
+	@echo Documentación generada en $(OUT_DIR)/html
