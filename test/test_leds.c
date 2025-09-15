@@ -80,6 +80,9 @@ void test_apagar_todos_los_leds(void) {
 
 // consultar si un led esta encendido
 void test_consultar_si_un_led_esta_encendido(void) {
+    TEST_ASSERT_FALSE(leds_is_on(4));
+    leds_turn_on(4);
+    TEST_ASSERT_TRUE(leds_is_on(4));
 }
 
 // consultar si un led esta apagado
