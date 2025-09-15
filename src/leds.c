@@ -45,3 +45,10 @@ void leds_turn_on_all_leds(void) {
 void leds_turn_off_all_leds(void) {
     *port = ALL_LED_OFF;
 }
+
+bool leds_is_on(int led) {
+    if (!is_led_valid(led)) {
+        return false;
+    }
+    return (*port & led_to_mask(led));
+}
